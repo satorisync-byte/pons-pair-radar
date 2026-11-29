@@ -20,8 +20,8 @@
   }
  ],
  "baseline_ts": 1791838614,
- "aggiornato": 1795901959,
- "blocco": 125310001,
+ "aggiornato": 1795919912,
+ "blocco": 125452582,
  "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
  "metodo": "eth_getLogs (PairTokenApprovalUpdated + PairTokenEconomicsUpdated, blocchi da 10M) + eth_call approvedPairTokens/pairTokenEconomics",
  "primo_avvio": false,
