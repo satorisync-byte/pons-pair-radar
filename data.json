@@ -1,6 +1,38 @@
 {
  "novita": [
   {
+   "tipo": "nuovo_rh",
+   "ts": 1797284529,
+   "ticker": "DKNG",
+   "nome": "DraftKings",
+   "indirizzo": "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c",
+   "robinhood": true
+  },
+  {
+   "tipo": "nuovo_rh",
+   "ts": 1797284529,
+   "ticker": "HAS",
+   "nome": "Hasbro",
+   "indirizzo": "0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa",
+   "robinhood": true
+  },
+  {
+   "tipo": "nuovo_rh",
+   "ts": 1797284529,
+   "ticker": "SONY",
+   "nome": "Sony",
+   "indirizzo": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
+   "robinhood": true
+  },
+  {
+   "tipo": "nuovo_rh",
+   "ts": 1797284529,
+   "ticker": "SPOT",
+   "nome": "Spotify",
+   "indirizzo": "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407",
+   "robinhood": true
+  },
+  {
    "tipo": "approvato",
    "ts": 1797009990,
    "ticker": "CMG",
@@ -139,19 +171,19 @@
   }
  ],
  "baseline_ts": 1791838614,
- "aggiornato": 1797223324,
- "blocco": 137591186,
+ "aggiornato": 1797284529,
+ "blocco": 138171130,
  "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
  "metodo": "eth_getLogs (PairTokenApprovalUpdated + PairTokenEconomicsUpdated, blocchi da 10M) + eth_call approvedPairTokens/pairTokenEconomics",
  "primo_avvio": false,
  "conteggi": {
   "pons": 95,
-  "nuovo": 0,
+  "nuovo": 4,
   "candidato": 125,
   "revocato": 0,
   "altro": 0,
   "pons_robinhood": 87,
-  "robinhood_totale": 212
+  "robinhood_totale": 216
  },
  "errori": [],
  "token": [
@@ -2417,6 +2449,82 @@
    "eventi": 1,
    "visto_rh_ts": 1791838614,
    "explorer": "https://robinhoodchain.blockscout.com/token/0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec"
+  },
+  {
+   "indirizzo": "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c",
+   "ticker": "DKNG",
+   "nome": "DraftKings",
+   "stato_rh": "active",
+   "logo": "https://cdn.robinhood.com/ncw_assets/logos/0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c.png",
+   "isin": "US26142V1052",
+   "decimali": 18,
+   "robinhood": true,
+   "stato": "nuovo",
+   "nuovo_rh": true,
+   "approvato_ts": null,
+   "approvato_tx": null,
+   "revocato_ts": null,
+   "economia": null,
+   "eventi": 0,
+   "visto_rh_ts": 1797284529,
+   "explorer": "https://robinhoodchain.blockscout.com/token/0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c"
+  },
+  {
+   "indirizzo": "0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa",
+   "ticker": "HAS",
+   "nome": "Hasbro",
+   "stato_rh": "active",
+   "logo": "https://cdn.robinhood.com/ncw_assets/logos/0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa.png",
+   "isin": "US4180561072",
+   "decimali": 18,
+   "robinhood": true,
+   "stato": "nuovo",
+   "nuovo_rh": true,
+   "approvato_ts": null,
+   "approvato_tx": null,
+   "revocato_ts": null,
+   "economia": null,
+   "eventi": 0,
+   "visto_rh_ts": 1797284529,
+   "explorer": "https://robinhoodchain.blockscout.com/token/0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa"
+  },
+  {
+   "indirizzo": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
+   "ticker": "SONY",
+   "nome": "Sony",
+   "stato_rh": "active",
+   "logo": "https://cdn.robinhood.com/ncw_assets/logos/0x8b8daa9d27741528f567221ed724abb963d9ab26.png",
+   "isin": "US8356993076",
+   "decimali": 18,
+   "robinhood": true,
+   "stato": "nuovo",
+   "nuovo_rh": true,
+   "approvato_ts": null,
+   "approvato_tx": null,
+   "revocato_ts": null,
+   "economia": null,
+   "eventi": 0,
+   "visto_rh_ts": 1797284529,
+   "explorer": "https://robinhoodchain.blockscout.com/token/0x8b8daa9d27741528f567221ed724abb963d9ab26"
+  },
+  {
+   "indirizzo": "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407",
+   "ticker": "SPOT",
+   "nome": "Spotify",
+   "stato_rh": "active",
+   "logo": "https://cdn.robinhood.com/ncw_assets/logos/0x94e1c8e6009f4e4717388c02bed4c08f1fce7407.png",
+   "isin": "LU1778762911",
+   "decimali": 18,
+   "robinhood": true,
+   "stato": "nuovo",
+   "nuovo_rh": true,
+   "approvato_ts": null,
+   "approvato_tx": null,
+   "revocato_ts": null,
+   "economia": null,
+   "eventi": 0,
+   "visto_rh_ts": 1797284529,
+   "explorer": "https://robinhoodchain.blockscout.com/token/0x94e1c8e6009f4e4717388c02bed4c08f1fce7407"
   },
   {
    "indirizzo": "0x521cf887e6531c6f667b5bc4d896e5d9bfe8eb2e",
