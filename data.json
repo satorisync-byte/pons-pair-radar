@@ -96,62 +96,6 @@
    "tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446"
   },
   {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "CMG",
-   "nome": "Chipotle",
-   "indirizzo": "0x677406e6d47a78dd9416cad79d93f8551282e5f6",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "DASH",
-   "nome": "DoorDash",
-   "indirizzo": "0x9ceed531991d5c04c69a2497056c4b3e984bca4d",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "DPZ",
-   "nome": "Domino's Pizza",
-   "indirizzo": "0x999129f011665f03516186bbf1a61476bc531323",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "KO",
-   "nome": "Coca-Cola",
-   "indirizzo": "0xd938e7a9dfc827151815f0caa2da82dca01de137",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "MNST",
-   "nome": "Monster",
-   "indirizzo": "0x22d8e3b004288da6da60195a17031eba47d537e7",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "PEP",
-   "nome": "PepsiCo",
-   "indirizzo": "0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1796890003,
-   "ticker": "SBUX",
-   "nome": "Starbucks",
-   "indirizzo": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
-   "robinhood": true
-  },
-  {
    "tipo": "approvato",
    "ts": 1795442706,
    "ticker": "TTEQ",
@@ -171,8 +115,8 @@
   }
  ],
  "baseline_ts": 1791838614,
- "aggiornato": 1797488202,
- "blocco": 140102962,
+ "aggiornato": 1797514075,
+ "blocco": 140340629,
  "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
  "metodo": "eth_getLogs (PairTokenApprovalUpdated + PairTokenEconomicsUpdated, blocchi da 10M) + eth_call approvedPairTokens/pairTokenEconomics",
  "primo_avvio": false,
@@ -197,7 +141,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
@@ -222,7 +165,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
@@ -247,7 +189,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
@@ -272,7 +213,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
@@ -297,7 +237,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
@@ -322,7 +261,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
@@ -347,7 +285,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797009990,
    "approvato_tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446",
    "revocato_ts": null,
