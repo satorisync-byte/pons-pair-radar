@@ -139,20 +139,11 @@
    "indirizzo": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
    "robinhood": true,
    "tx": "0x1c3d105931d25fce2a347db53f81972e808bc79bd007a8c5e53e38cdbde50665"
-  },
-  {
-   "tipo": "approvato",
-   "ts": 1795096882,
-   "ticker": "ANT",
-   "nome": "Anthropic, PBC Class A Common Stock",
-   "indirizzo": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-   "robinhood": true,
-   "tx": "0x853a806e86414fe394d4fdfd27cd16bd503355f3565e5060ecc8e9c4b4cd1995"
   }
  ],
  "baseline_ts": 1791838614,
- "aggiornato": 1797685002,
- "blocco": 141918063,
+ "aggiornato": 1797701353,
+ "blocco": 142059828,
  "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
  "metodo": "eth_getLogs (PairTokenApprovalUpdated + PairTokenEconomicsUpdated, blocchi da 10M) + eth_call approvedPairTokens/pairTokenEconomics",
  "primo_avvio": false,
