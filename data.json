@@ -37,38 +37,6 @@
    "tx": "0x9e1ae27121c32331dbf4207a1dbdb3acfee9badf30b3d4b8cb0384a999ea9803"
   },
   {
-   "tipo": "nuovo_rh",
-   "ts": 1797284529,
-   "ticker": "DKNG",
-   "nome": "DraftKings",
-   "indirizzo": "0x0ef754390ff70ee1f2326b3be86f3e51bd0e425c",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1797284529,
-   "ticker": "HAS",
-   "nome": "Hasbro",
-   "indirizzo": "0x4cb1967bf60deeb4be4d3274dc319958eff2f0aa",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1797284529,
-   "ticker": "SONY",
-   "nome": "Sony",
-   "indirizzo": "0x8b8daa9d27741528f567221ed724abb963d9ab26",
-   "robinhood": true
-  },
-  {
-   "tipo": "nuovo_rh",
-   "ts": 1797284529,
-   "ticker": "SPOT",
-   "nome": "Spotify",
-   "indirizzo": "0x94e1c8e6009f4e4717388c02bed4c08f1fce7407",
-   "robinhood": true
-  },
-  {
    "tipo": "approvato",
    "ts": 1797009990,
    "ticker": "CMG",
@@ -142,8 +110,8 @@
   }
  ],
  "baseline_ts": 1791838614,
- "aggiornato": 1797868975,
- "blocco": 143444602,
+ "aggiornato": 1797893878,
+ "blocco": 143671936,
  "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
  "metodo": "eth_getLogs (PairTokenApprovalUpdated + PairTokenEconomicsUpdated, blocchi da 10M) + eth_call approvedPairTokens/pairTokenEconomics",
  "primo_avvio": false,
@@ -168,7 +136,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797612641,
    "approvato_tx": "0x9e1ae27121c32331dbf4207a1dbdb3acfee9badf30b3d4b8cb0384a999ea9803",
    "revocato_ts": null,
@@ -193,7 +160,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797612641,
    "approvato_tx": "0x9e1ae27121c32331dbf4207a1dbdb3acfee9badf30b3d4b8cb0384a999ea9803",
    "revocato_ts": null,
@@ -218,7 +184,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797612641,
    "approvato_tx": "0x9e1ae27121c32331dbf4207a1dbdb3acfee9badf30b3d4b8cb0384a999ea9803",
    "revocato_ts": null,
@@ -243,7 +208,6 @@
    "decimali": 18,
    "robinhood": true,
    "stato": "pons",
-   "nuovo_rh": true,
    "approvato_ts": 1797612641,
    "approvato_tx": "0x9e1ae27121c32331dbf4207a1dbdb3acfee9badf30b3d4b8cb0384a999ea9803",
    "revocato_ts": null,
