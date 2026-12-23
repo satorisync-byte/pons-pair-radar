@@ -98,20 +98,11 @@
    "indirizzo": "0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2",
    "robinhood": true,
    "tx": "0x6cf6942e10b927ed238932cdb06db75f4a903469f1ac6ee380c9e8cb082d8446"
-  },
-  {
-   "tipo": "approvato",
-   "ts": 1795442706,
-   "ticker": "TTEQ",
-   "nome": "T. Rowe Price Exchange-Traded Funds, Inc. T. Rowe Price Technology ETF",
-   "indirizzo": "0x80e10255a83b257f5a8674d363f547842aa53b8e",
-   "robinhood": true,
-   "tx": "0x1c3d105931d25fce2a347db53f81972e808bc79bd007a8c5e53e38cdbde50665"
   }
  ],
  "baseline_ts": 1791838614,
- "aggiornato": 1798017527,
- "blocco": 144777938,
+ "aggiornato": 1798044301,
+ "blocco": 145013088,
  "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
  "metodo": "eth_getLogs (PairTokenApprovalUpdated + PairTokenEconomicsUpdated, blocchi da 10M) + eth_call approvedPairTokens/pairTokenEconomics",
  "primo_avvio": false,
